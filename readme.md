@@ -1,5 +1,5 @@
 <div align="center">
-<img src="/images/I-am-Toby.png" width="300" height="auto" alt="I'm Toby" />
+<img src="/images/I-am-Toby.png" width="100%" height="auto" alt="I'm Toby" />
 <br />
 <img src="/svg/astro.svg" width="32" height="auto" alt="Astro" />
 <img src="/svg/atlassian.svg" width="32" height="auto" alt="Atlassian" />
@@ -15,6 +15,35 @@
 <img src="/svg/go.svg" width="32" height="auto" alt="Go" />
 <img src="/svg/html-5.svg" width="32" height="auto" alt="HTML" />
 <img src="/svg/hugo.svg" width="32" height="auto" alt="HuGo" />
+<img src="/svg/i18next.svg" width="32" height="auto" alt="i18Next" />
+<img src="/svg/javascript.svg" width="32" height="auto" alt="Javascript" />
+<img src="/svg/jira.svg" width="32" height="auto" alt="Jira" />
+<img src="/svg/jquery.svg" width="32" height="auto" alt="jquery" />
+<img src="/svg/laravel.svg" width="32" height="auto" alt="Laravel" />
+<img src="/svg/mysql.svg" width="32" height="auto" alt="MySQL" />
+<img src="/svg/next.svg" width="32" height="auto" alt="Next" />
+<img src="/svg/nextjs.svg" width="32" height="auto" alt="Next JS" />
+<img src="/svg/nodejs.svg" width="32" height="auto" alt="Node JS" />
+<img src="/svg/nuxt.svg" width="32" height="auto" alt="Nuxt" />
+<img src="/svg/photoshop.svg" width="32" height="auto" alt="Photoshop" />
+<img src="/svg/php.svg" width="32" height="auto" alt="PHP" />
+<img src="/svg/pinia.svg" width="32" height="auto" alt="Pinia" />
+<img src="/svg/postman.svg" width="32" height="auto" alt="Postman" />
+<img src="/svg/prisma.svg" width="32" height="auto" alt="Prisma" />
+<img src="/svg/react.svg" width="32" height="auto" alt="React" />
+<img src="/svg/render.svg" width="32" height="auto" alt="Render" />
+<img src="/svg/sass.svg" width="32" height="auto" alt="Sass" />
+<img src="/svg/shad-cn.svg" width="32" height="auto" alt="Shad CN" />
+<img src="/svg/typescript.svg" width="32" height="auto" alt="Typescript" />
+<img src="/svg/vercel.svg" width="32" height="auto" alt="Vercel" />
+<img src="/svg/vite.svg" width="32" height="auto" alt="Vitest" />
+<img src="/svg/vscode.svg" width="32" height="auto" alt="VS Code" />
+<img src="/svg/vue.svg" width="32" height="auto" alt="Vue" />
+<img src="/svg/webpack.svg" width="32" height="auto" alt="Webpack" />
+<img src="/svg/wordpress.svg" width="32" height="auto" alt="WordPress" />
+<img src="/svg/wxt.svg" width="32" height="auto" alt="WXT" />
+<img src="/svg/xd.svg" width="32" height="auto" alt="XD" />
+<img src="/svg/zod.svg" width="32" height="auto" alt="Zod" />
 
 
 
