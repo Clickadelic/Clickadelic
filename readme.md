@@ -8,6 +8,10 @@
 <img src="/svg/chrome.svg" width="32" height="auto" alt="Chrome" />
 <img src="/svg/css-3.svg" width="32" height="auto" alt="CSS" />
 <img src="/svg/docker.svg" width="32" height="auto" alt="Docker" />
+<img src="/svg/esbuild.svg" width="32" height="auto" alt="ES BUILD" />
+<img src="/svg/figma.svg" width="32" height="auto" alt="figma" />
+<img src="/svg/github.svg" width="32" height="auto" alt="Github" />
+<img src="/svg/gitlab.svg" width="32" height="auto" alt="GitLab" />
 
 
 
