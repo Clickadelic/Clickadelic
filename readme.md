@@ -1,5 +1,5 @@
 <div align="center">
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Titillium+Web&pause=1000&color=EB0C9D&center=true&vCenter=true&multiline=true&width=435&height=100&lines=Full-Stack+Developer;UI%2FUX+Expert;15+Years+of+experience)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Titillium+Web&pause=1000&color=EB0C9D&center=true&vCenter=true&multiline=true&width=435&height=100&lines=Full-Stack+Developer;UI%2FUX+Expert;15+Years+of+experience&v=2)](https://git.io/typing-svg)
 
 </div>
 <br />
