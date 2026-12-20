@@ -1,26 +1,25 @@
 <p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&duration=1&pause=1000&color=EB0C9D&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Toby" alt="Typing SVG" /></a></p>
-<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&duration=4000&pause=800&color=EB0C9D&center=true&vCenter=true&width=435&lines=Full-Stack+Developer...;...UI%2FUX+Expert...;...with+15+years+of+experience...;...and+this...;...is+my+stack%3A" alt="Typing SVG" /></a></p>
+<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&duration=5000&pause=1000&color=EB0C9D&center=true&vCenter=true&width=435&lines=Full-Stack+Developer...;...UI%2FUX+Expert...;...with+15+years+of+experience...;...and+this...;...is+my+stack%3A" alt="Typing SVG" /></a></p>
 
 <p align="center">
 <img src="/svg/html-5.svg" width="64" height="auto" alt="HTML" />
 <img src="/svg/css-3.svg" width="64" height="auto" alt="CSS" />
 <img src="/svg/javascript.svg" width="64" height="auto" alt="Javascript" />
+<img src="/svg/typescript.svg" width="32" height="auto" alt="Typescript" />
 <img src="/svg/php.svg" width="64" height="auto" alt="PHP" />
 <img src="/svg/go.svg" width="64" height="auto" alt="Go" />
 <img src="/svg/docker.svg" width="64" height="auto" alt="Docker" />
 <img src="/svg/figma.svg" width="64" height="auto" alt="figma" />
 <img src="/svg/mysql.svg" width="64" height="auto" alt="MySQL" />
 </p>
-<!--
-<br />
+<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&duration=1&pause=1000&color=EB0C9D&center=true&vCenter=true&width=435&lines=The-frameworks-I-use:" alt="Typing SVG" /></a></p>
+<p align="center">
 <img src="/svg/astro.svg" width="32" height="auto" alt="Astro" />
 <img src="/svg/bootstrap-5.svg" width="32" height="auto" alt="Bootstrap" />
-<img src="/svg/esbuild.svg" width="32" height="auto" alt="ES BUILD" />
-<img src="/svg/github.svg" width="32" height="auto" alt="Github" />
-<img src="/svg/gitlab.svg" width="32" height="auto" alt="GitLab" />
+<img src="/svg/TailWind-CSS.svg" width="32" height="auto" alt="Tailwind CSS" />
 <img src="/svg/hugo.svg" width="32" height="auto" alt="HuGo" />
+<img src="/svg/esbuild.svg" width="32" height="auto" alt="ES BUILD" />
 <img src="/svg/i18next.svg" width="32" height="auto" alt="i18Next" />
-<img src="/svg/jira.svg" width="32" height="auto" alt="Jira" />
 <img src="/svg/jquery.svg" width="32" height="auto" alt="jquery" />
 <img src="/svg/laravel.svg" width="32" height="auto" alt="Laravel" />
 <img src="/svg/nextjs.svg" width="32" height="auto" alt="Next JS" />
@@ -34,18 +33,19 @@
 <img src="/svg/render.svg" width="32" height="auto" alt="Render" />
 <img src="/svg/sass.svg" width="32" height="auto" alt="Sass" />
 <img src="/svg/shad-cn.svg" width="32" height="auto" alt="Shad CN" />
-<img src="/svg/typescript.svg" width="32" height="auto" alt="Typescript" />
 <img src="/svg/vercel.svg" width="32" height="auto" alt="Vercel" />
 <img src="/svg/vite.svg" width="32" height="auto" alt="Vitest" />
-<img src="/svg/vscode.svg" width="32" height="auto" alt="VS Code" />
 <img src="/svg/vue.svg" width="32" height="auto" alt="Vue" />
-<img src="/svg/webpack.svg" width="32" height="auto" alt="Webpack" />
 <img src="/svg/wordpress.svg" width="32" height="auto" alt="WordPress" />
 <img src="/svg/wxt.svg" width="32" height="auto" alt="WXT" />
-<img src="/svg/xd.svg" width="32" height="auto" alt="XD" />
 <img src="/svg/zod.svg" width="32" height="auto" alt="Zod" />
-<img src="/svg/chrome.svg" width="32" height="auto" alt="Chrome" />
+</p>
+<!--
+<img src="/svg/vscode.svg" width="32" height="auto" alt="VS Code" />
+<img src="/svg/github.svg" width="32" height="auto" alt="Github" />
+<img src="/svg/gitlab.svg" width="32" height="auto" alt="GitLab" />
+<img src="/svg/webpack.svg" width="32" height="auto" alt="Webpack" />
+<img src="/svg/jira.svg" width="32" height="auto" alt="Jira" />
 <img src="/svg/atlassian.svg" width="32" height="auto" alt="Atlassian" />
 <img src="/svg/bitbucket.svg" width="32" height="auto" alt="Bitbucket" />
 -->
-
