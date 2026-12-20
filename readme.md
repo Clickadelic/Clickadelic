@@ -1,6 +1,6 @@
 <div align="center">
-<img src="/images/I-am-Toby.png" width="100%" height="auto" alt="I'm Toby" />
-
+<img src="/images/I-am-Toby.png" width="260" height="auto" alt="I'm Toby" />
+<br />
 <img src="/svg/astro.svg" width="32" height="auto" alt="Astro" />
 <img src="/svg/atlassian.svg" width="32" height="auto" alt="Atlassian" />
 <img src="/svg/bitbucket.svg" width="32" height="auto" alt="Bitbucket" />
@@ -12,6 +12,9 @@
 <img src="/svg/figma.svg" width="32" height="auto" alt="figma" />
 <img src="/svg/github.svg" width="32" height="auto" alt="Github" />
 <img src="/svg/gitlab.svg" width="32" height="auto" alt="GitLab" />
+<img src="/svg/go.svg" width="32" height="auto" alt="Go" />
+<img src="/svg/html-5.svg" width="32" height="auto" alt="HTML" />
+<img src="/svg/hugo.svg" width="32" height="auto" alt="HuGo" />
 
 
 
