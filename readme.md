@@ -2,15 +2,15 @@
 <p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&duration=5000&pause=1000&color=EB0C9D&center=true&vCenter=true&width=435&lines=Full-Stack+Developer...;...UI%2FUX+Expert...;...with+15+years+of+experience...;...and+this...;...is+my+stack%3A" alt="Typing SVG" /></a></p>
 
 <p align="center">
-<img src="/svg/html-5.svg" width="64" height="auto" alt="HTML" />
-<img src="/svg/css-3.svg" width="64" height="auto" alt="CSS" />
-<img src="/svg/javascript.svg" width="64" height="auto" alt="Javascript" />
+<img src="/svg/html-5.svg" width="32" height="auto" alt="HTML" />
+<img src="/svg/css-3.svg" width="32" height="auto" alt="CSS" />
+<img src="/svg/javascript.svg" width="32" height="auto" alt="Javascript" />
 <img src="/svg/typescript.svg" width="32" height="auto" alt="Typescript" />
-<img src="/svg/php.svg" width="64" height="auto" alt="PHP" />
-<img src="/svg/mysql.svg" width="64" height="auto" alt="MySQL" />
-<img src="/svg/go.svg" width="64" height="auto" alt="Go" />
-<img src="/svg/docker.svg" width="64" height="auto" alt="Docker" />
-<img src="/svg/figma.svg" width="64" height="auto" alt="figma" />
+<img src="/svg/php.svg" width="32" height="auto" alt="PHP" />
+<img src="/svg/mysql.svg" width="32" height="auto" alt="MySQL" />
+<img src="/svg/go.svg" width="32" height="auto" alt="Go" />
+<img src="/svg/docker.svg" width="32" height="auto" alt="Docker" />
+<img src="/svg/figma.svg" width="32" height="auto" alt="figma" />
 </p>
 <p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&duration=1&pause=1000&color=EB0C9D&center=true&vCenter=true&width=435&lines=The%20frameworks%20which%20I%20use:" alt="My Framworks" /></a></p>
 <p align="center">
