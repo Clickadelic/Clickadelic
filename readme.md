@@ -1,23 +1,21 @@
 <p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&duration=1&pause=1000&color=EB0C9D&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Toby" alt="Typing SVG" /></a></p>
 <p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&duration=4000&pause=800&color=EB0C9D&center=true&vCenter=true&width=435&lines=Full-Stack+Developer...;...UI%2FUX+Expert...;...with+15+years+of+experience...;...and+this...;...is+my+stack%3A" alt="Typing SVG" /></a></p>
 
+<img src="/svg/html-5.svg" width="32" height="auto" alt="HTML" />
+<img src="/svg/css-3.svg" width="32" height="auto" alt="CSS" />
+<img src="/svg/javascript.svg" width="32" height="auto" alt="Javascript" />
+<img src="/svg/php.svg" width="32" height="auto" alt="PHP" />
+<img src="/svg/go.svg" width="32" height="auto" alt="Go" />
 <br />
 <img src="/svg/astro.svg" width="32" height="auto" alt="Astro" />
-<img src="/svg/atlassian.svg" width="32" height="auto" alt="Atlassian" />
-<img src="/svg/bitbucket.svg" width="32" height="auto" alt="Bitbucket" />
 <img src="/svg/bootstrap-5.svg" width="32" height="auto" alt="Bootstrap" />
-<img src="/svg/chrome.svg" width="32" height="auto" alt="Chrome" />
-<img src="/svg/css-3.svg" width="32" height="auto" alt="CSS" />
 <img src="/svg/docker.svg" width="32" height="auto" alt="Docker" />
 <img src="/svg/esbuild.svg" width="32" height="auto" alt="ES BUILD" />
 <img src="/svg/figma.svg" width="32" height="auto" alt="figma" />
 <img src="/svg/github.svg" width="32" height="auto" alt="Github" />
 <img src="/svg/gitlab.svg" width="32" height="auto" alt="GitLab" />
-<img src="/svg/go.svg" width="32" height="auto" alt="Go" />
-<img src="/svg/html-5.svg" width="32" height="auto" alt="HTML" />
 <img src="/svg/hugo.svg" width="32" height="auto" alt="HuGo" />
 <img src="/svg/i18next.svg" width="32" height="auto" alt="i18Next" />
-<img src="/svg/javascript.svg" width="32" height="auto" alt="Javascript" />
 <img src="/svg/jira.svg" width="32" height="auto" alt="Jira" />
 <img src="/svg/jquery.svg" width="32" height="auto" alt="jquery" />
 <img src="/svg/laravel.svg" width="32" height="auto" alt="Laravel" />
@@ -26,7 +24,6 @@
 <img src="/svg/nodejs.svg" width="32" height="auto" alt="Node JS" />
 <img src="/svg/nuxt.svg" width="32" height="auto" alt="Nuxt" />
 <img src="/svg/photoshop.svg" width="32" height="auto" alt="Photoshop" />
-<img src="/svg/php.svg" width="32" height="auto" alt="PHP" />
 <img src="/svg/pinia.svg" width="32" height="auto" alt="Pinia" />
 <img src="/svg/postman.svg" width="32" height="auto" alt="Postman" />
 <img src="/svg/prisma.svg" width="32" height="auto" alt="Prisma" />
@@ -44,4 +41,8 @@
 <img src="/svg/wxt.svg" width="32" height="auto" alt="WXT" />
 <img src="/svg/xd.svg" width="32" height="auto" alt="XD" />
 <img src="/svg/zod.svg" width="32" height="auto" alt="Zod" />
+
+<img src="/svg/chrome.svg" width="32" height="auto" alt="Chrome" />
+<img src="/svg/atlassian.svg" width="32" height="auto" alt="Atlassian" />
+<img src="/svg/bitbucket.svg" width="32" height="auto" alt="Bitbucket" />
 
