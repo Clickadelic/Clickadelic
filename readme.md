@@ -44,7 +44,6 @@
 <img src="/svg/wxt.svg" width="32" height="auto" alt="WXT" />
 <img src="/svg/xd.svg" width="32" height="auto" alt="XD" />
 <img src="/svg/zod.svg" width="32" height="auto" alt="Zod" />
-
 <img src="/svg/chrome.svg" width="32" height="auto" alt="Chrome" />
 <img src="/svg/atlassian.svg" width="32" height="auto" alt="Atlassian" />
 <img src="/svg/bitbucket.svg" width="32" height="auto" alt="Bitbucket" />
