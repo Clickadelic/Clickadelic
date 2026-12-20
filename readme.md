@@ -19,8 +19,6 @@
 <img src="/svg/tailwind.svg" width="32" height="auto" alt="Tailwind CSS" />
 <img src="/svg/hugo.svg" width="32" height="auto" alt="HuGo" />
 <img src="/svg/esbuild.svg" width="32" height="auto" alt="ES BUILD" />
-<img src="/svg/i18next.svg" width="32" height="auto" alt="i18Next" />
-<img src="/svg/jquery.svg" width="32" height="auto" alt="jquery" />
 <img src="/svg/laravel.svg" width="32" height="auto" alt="Laravel" />
 <img src="/svg/nextjs.svg" width="32" height="auto" alt="Next JS" />
 <img src="/svg/nodejs.svg" width="32" height="auto" alt="Node JS" />
@@ -30,10 +28,8 @@
 <img src="/svg/postman.svg" width="32" height="auto" alt="Postman" />
 <img src="/svg/prisma.svg" width="32" height="auto" alt="Prisma" />
 <img src="/svg/react.svg" width="32" height="auto" alt="React" />
-<img src="/svg/render.svg" width="32" height="auto" alt="Render" />
 <img src="/svg/sass.svg" width="32" height="auto" alt="Sass" />
 <img src="/svg/shad-cn.svg" width="32" height="auto" alt="Shad CN" />
-<img src="/svg/vercel.svg" width="32" height="auto" alt="Vercel" />
 <img src="/svg/vite.svg" width="32" height="auto" alt="Vitest" />
 <img src="/svg/vue.svg" width="32" height="auto" alt="Vue" />
 <img src="/svg/wordpress.svg" width="32" height="auto" alt="WordPress" />
