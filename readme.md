@@ -1,5 +1,6 @@
 <div align="center">
-<img src="/images/I-am-Toby.png" width="230" height="60" alt="I'm Toby" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Titilium+Web&pause=1000&color=EB0C9D&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;UI%2FUX+Expert;15+Years+of+experience)](https://git.io/typing-svg)
+</div>
 <br />
 <img src="/svg/astro.svg" width="32" height="auto" alt="Astro" />
 <img src="/svg/atlassian.svg" width="32" height="auto" alt="Atlassian" />
@@ -44,6 +45,3 @@
 <img src="/svg/xd.svg" width="32" height="auto" alt="XD" />
 <img src="/svg/zod.svg" width="32" height="auto" alt="Zod" />
 
-
-
-</div>
