@@ -1,5 +1,5 @@
 <p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&size=24&duration=1&pause=1000&color=EB0C9D&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Toby" alt="Typing SVG" /></a></p>
-<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&pause=1000&color=EB0C9D&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;UI%2FUX+Expert;15+Years+of+experience" alt="Typing SVG" /></a></p>
+<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&pause=1000&color=EB0C9D&center=true&vCenter=true&width=435&lines=Full-Stack+Developer...;...UI%2FUX+Expert...;...with+15+Years+of+experience...;...and+this+is+my+stack" alt="Typing SVG" /></a></p>
 
 <br />
 <img src="/svg/astro.svg" width="32" height="auto" alt="Astro" />
