@@ -21,7 +21,6 @@
 <img src="/svg/jquery.svg" width="32" height="auto" alt="jquery" />
 <img src="/svg/laravel.svg" width="32" height="auto" alt="Laravel" />
 <img src="/svg/mysql.svg" width="32" height="auto" alt="MySQL" />
-<img src="/svg/next.svg" width="32" height="auto" alt="Next" />
 <img src="/svg/nextjs.svg" width="32" height="auto" alt="Next JS" />
 <img src="/svg/nodejs.svg" width="32" height="auto" alt="Node JS" />
 <img src="/svg/nuxt.svg" width="32" height="auto" alt="Nuxt" />
