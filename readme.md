@@ -11,6 +11,7 @@
 <img src="/svg/figma.svg" width="64" height="auto" alt="figma" />
 <img src="/svg/mysql.svg" width="64" height="auto" alt="MySQL" />
 </p>
+<!--
 <br />
 <img src="/svg/astro.svg" width="32" height="auto" alt="Astro" />
 <img src="/svg/bootstrap-5.svg" width="32" height="auto" alt="Bootstrap" />
@@ -47,4 +48,5 @@
 <img src="/svg/chrome.svg" width="32" height="auto" alt="Chrome" />
 <img src="/svg/atlassian.svg" width="32" height="auto" alt="Atlassian" />
 <img src="/svg/bitbucket.svg" width="32" height="auto" alt="Bitbucket" />
+-->
 
