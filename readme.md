@@ -12,7 +12,7 @@
 <img src="/svg/docker.svg" width="32" height="auto" alt="Docker" />
 <img src="/svg/figma.svg" width="32" height="auto" alt="figma" />
 </p>
-<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&duration=1&pause=1000&color=EB0C9D&repeat=false&width=500&lines=...and+these+are+the+frameworks%2C+which+I+use!" alt="Typing SVG" /></a></p>
+<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&duration=1&pause=1000&color=EB0C9D&repeat=false&width=500&lines=...and+these+are+the+frameworks+I+use!" alt="Typing SVG" /></a></p>
 <p align="center">
 <img src="/svg/astro.svg" width="32" height="auto" alt="Astro" />
 <img src="/svg/bootstrap-5.svg" width="32" height="auto" alt="Bootstrap" />
