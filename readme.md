@@ -1,1 +1,1 @@
-![I am Toby](https://github.com/Clickadelic/Clickadelic/images/Im-Toby.png)
+![I am Toby](./images/Im-Toby.png)
