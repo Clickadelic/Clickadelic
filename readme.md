@@ -7,16 +7,16 @@
 <img src="/svg/javascript.svg" width="64" height="auto" alt="Javascript" />
 <img src="/svg/typescript.svg" width="32" height="auto" alt="Typescript" />
 <img src="/svg/php.svg" width="64" height="auto" alt="PHP" />
+<img src="/svg/mysql.svg" width="64" height="auto" alt="MySQL" />
 <img src="/svg/go.svg" width="64" height="auto" alt="Go" />
 <img src="/svg/docker.svg" width="64" height="auto" alt="Docker" />
 <img src="/svg/figma.svg" width="64" height="auto" alt="figma" />
-<img src="/svg/mysql.svg" width="64" height="auto" alt="MySQL" />
 </p>
-<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&duration=1&pause=1000&color=EB0C9D&center=true&vCenter=true&width=435&lines=The-frameworks-I-use:" alt="Typing SVG" /></a></p>
+<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&duration=1&pause=1000&color=EB0C9D&center=true&vCenter=true&width=435&lines=The%20frameworks%20which%20I%20use:" alt="My Framworks" /></a></p>
 <p align="center">
 <img src="/svg/astro.svg" width="32" height="auto" alt="Astro" />
 <img src="/svg/bootstrap-5.svg" width="32" height="auto" alt="Bootstrap" />
-<img src="/svg/TailWind-CSS.svg" width="32" height="auto" alt="Tailwind CSS" />
+<img src="/svg/tailwind.svg" width="32" height="auto" alt="Tailwind CSS" />
 <img src="/svg/hugo.svg" width="32" height="auto" alt="HuGo" />
 <img src="/svg/esbuild.svg" width="32" height="auto" alt="ES BUILD" />
 <img src="/svg/i18next.svg" width="32" height="auto" alt="i18Next" />
