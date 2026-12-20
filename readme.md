@@ -1,5 +1,5 @@
 <div align="center">
-<img src="/images/I-am-Toby.png" width="260" height="auto" alt="I'm Toby" />
+<img src="/images/I-am-Toby.png" width="300" height="auto" alt="I'm Toby" />
 <br />
 <img src="/svg/astro.svg" width="32" height="auto" alt="Astro" />
 <img src="/svg/atlassian.svg" width="32" height="auto" alt="Atlassian" />
