@@ -2,15 +2,23 @@
 <p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&duration=5000&pause=1000&color=EB0C9D&center=true&vCenter=true&width=435&lines=Full-Stack+Developer...;...UI%2FUX+Expert...;...with+15+years+of+experience...;...and+this...;...is+my+stack%3A" alt="Typing SVG" /></a></p>
 
 <p align="center">
-<img src="/svg/html-5.svg" width="32" height="auto" alt="HTML" />
-<img src="/svg/css-3.svg" width="32" height="auto" alt="CSS" />
-<img src="/svg/javascript.svg" width="32" height="auto" alt="Javascript" />
-<img src="/svg/typescript.svg" width="32" height="auto" alt="Typescript" />
-<img src="/svg/php.svg" width="32" height="auto" alt="PHP" />
-<img src="/svg/mysql.svg" width="32" height="auto" alt="MySQL" />
-<img src="/svg/go.svg" width="32" height="auto" alt="Go" />
-<img src="/svg/docker.svg" width="32" height="auto" alt="Docker" />
-<img src="/svg/figma.svg" width="32" height="auto" alt="figma" />
+<a href="https://html5.org/" title="HTML 5" target="_blank">
+	<img src="/svg/html-5.svg" width="32" height="auto" alt="HTML" />
+</a>
+<a href="https://www.css3.info/" title="CSS 3" target="_blank">
+	<img src="/svg/css-3.svg" width="32" height="auto" alt="CSS" />
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="Javascript" target="_blank">
+	<img src="/svg/javascript.svg" width="32" height="auto" alt="Javascript" />
+</a>
+<a href="https://www.typescriptlang.org/" title="Typescript" target="_blank">
+	<img src="/svg/typescript.svg" width="32" height="auto" alt="Typescript" />
+</a>
+<a href="" title="" target="_blank"><img src="/svg/php.svg" width="32" height="auto" alt="PHP" /></a>
+<a href="" title="" target="_blank"><img src="/svg/mysql.svg" width="32" height="auto" alt="MySQL" /></a>
+<a href="" title="" target="_blank"><img src="/svg/go.svg" width="32" height="auto" alt="Go" /></a>
+<a href="" title="" target="_blank"><img src="/svg/docker.svg" width="32" height="auto" alt="Docker" /></a>
+<a href="" title="" target="_blank"><img src="/svg/figma.svg" width="32" height="auto" alt="figma" /></a>
 </p>
 <p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&duration=1&pause=1000&color=EB0C9D&repeat=false&width=500&lines=...and+these+are+the+frameworks+I+use!" alt="Typing SVG" /></a></p>
 <p align="center">
