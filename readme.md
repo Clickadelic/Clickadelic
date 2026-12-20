@@ -1,11 +1,11 @@
 <p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&duration=1&pause=1000&color=EB0C9D&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Toby" alt="Typing SVG" /></a></p>
 <p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&duration=4000&pause=800&color=EB0C9D&center=true&vCenter=true&width=435&lines=Full-Stack+Developer...;...UI%2FUX+Expert...;...with+15+years+of+experience...;...and+this...;...is+my+stack%3A" alt="Typing SVG" /></a></p>
 
-<p align="center"><img src="/svg/html-5.svg" width="32" height="auto" alt="HTML" />
-<img src="/svg/css-3.svg" width="32" height="auto" alt="CSS" />
-<img src="/svg/javascript.svg" width="32" height="auto" alt="Javascript" />
-<img src="/svg/php.svg" width="32" height="auto" alt="PHP" />
-<img src="/svg/go.svg" width="32" height="auto" alt="Go" />
+<p align="center"><img src="/svg/html-5.svg" width="64" height="auto" alt="HTML" />
+<img src="/svg/css-3.svg" width="64" height="auto" alt="CSS" />
+<img src="/svg/javascript.svg" width="64" height="auto" alt="Javascript" />
+<img src="/svg/php.svg" width="64" height="auto" alt="PHP" />
+<img src="/svg/go.svg" width="64" height="auto" alt="Go" />
 </p>
 <br />
 <img src="/svg/astro.svg" width="32" height="auto" alt="Astro" />
