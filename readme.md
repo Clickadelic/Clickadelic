@@ -22,19 +22,19 @@
 <img src="/svg/laravel.svg" width="32" height="auto" alt="Laravel" />
 <img src="/svg/nextjs.svg" width="32" height="auto" alt="Next JS" />
 <img src="/svg/nodejs.svg" width="32" height="auto" alt="Node JS" />
-<img src="/svg/nuxt.svg" width="32" height="auto" alt="Nuxt" />
-<img src="/svg/photoshop.svg" width="32" height="auto" alt="Photoshop" />
-<img src="/svg/pinia.svg" width="32" height="auto" alt="Pinia" />
-<img src="/svg/postman.svg" width="32" height="auto" alt="Postman" />
 <img src="/svg/prisma.svg" width="32" height="auto" alt="Prisma" />
 <img src="/svg/react.svg" width="32" height="auto" alt="React" />
 <img src="/svg/sass.svg" width="32" height="auto" alt="Sass" />
 <img src="/svg/shad-cn.svg" width="32" height="auto" alt="Shad CN" />
 <img src="/svg/vite.svg" width="32" height="auto" alt="Vitest" />
 <img src="/svg/vue.svg" width="32" height="auto" alt="Vue" />
+<img src="/svg/nuxt.svg" width="32" height="auto" alt="Nuxt" />
+<img src="/svg/pinia.svg" width="32" height="auto" alt="Pinia" />
 <img src="/svg/wordpress.svg" width="32" height="auto" alt="WordPress" />
 <img src="/svg/wxt.svg" width="32" height="auto" alt="WXT" />
 <img src="/svg/zod.svg" width="32" height="auto" alt="Zod" />
+<img src="/svg/photoshop.svg" width="32" height="auto" alt="Photoshop" />
+<img src="/svg/postman.svg" width="32" height="auto" alt="Postman" />
 </p>
 <!--
 <img src="/svg/vscode.svg" width="32" height="auto" alt="VS Code" />
